@@ -1,0 +1,6 @@
+{
+  "name": "Wave Tours",
+  "description": "A premium multipage travel agency website featuring a luxury red and white aesthetic, glassmorphism UI, authentication modal, and responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
